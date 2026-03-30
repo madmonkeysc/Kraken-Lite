@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+  /* KRAKEN TOTAL WHITE MINIMALIST THEME */
+  --bg-app: #FFFFFF;
+  --bg-sidebar: #F9FAFB;
+  --bg-chat: #FFFFFF;
+  --bg-input: #F3F4F6;
+  
+  --text-main: #000000;
+  --text-muted: #6B7280;
+  
+  --border-color: #E5E7EB;
+  --border-hover: #D1D5DB;
+  
+  --accent: #2563EB; /* Blue Sapphire */
+  --accent-glow: rgba(37, 99, 235, 0.1);
+  --accent-hover: #1D4ED8;
+  --accent-disabled: #E5E7EB;
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  
+  --font-sans: 'Inter', -apple-system, sans-serif;
+  --font-display: 'Outfit', -apple-system, sans-serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-app);
+  color: var(--text-main);
+  line-height: 1.5;
+  min-height: 100vh;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+input, button, textarea, select {
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4, h5, .display-font {
+  font-family: var(--font-display);
+}
+
+/* Panel Styles */
+.glass-panel {
+  background: var(--bg-sidebar);
+  border-right: 1px solid var(--border-color);
+}
+
+.glass-input {
+  background: var(--bg-input);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+/* Scrollbar styles - subtle white track */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F9FAFB;
+}
+::-webkit-scrollbar-thumb {
+  background: #D1D5DB;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #9CA3AF;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Animations... */
+
+/* GITHUB LIGHT STYLE MARKDOWN */
+.markdown-body {
+  font-size: 0.95rem;
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+.markdown-body p {
+  margin-bottom: 1rem;
+}
+
+.markdown-body pre {
+  background-color: #F6F8FA; 
+  border: 1px solid #D0D7DE;
+  border-radius: var(--radius-sm);
+  padding: 1rem;
+  overflow-x: auto;
+  margin: 1rem 0;
+}
+
+.markdown-body code {
+  background-color: rgba(175, 184, 193, 0.2);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  color: #CF222E; /* Reddish code for light mode */
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  padding: 0;
+  color: #24292F; 
+}
+
+/* Icons and Utility */
+.btn-icon {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s ease;
+}
+.btn-icon:hover {
+  background: #E5E7EB;
+  color: var(--text-main);
+}
+.btn-icon-active {
+  background: #fee2e2;
+  color: #ef4444;
+}
